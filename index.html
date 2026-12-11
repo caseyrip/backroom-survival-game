@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>The Backrooms</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="grain"></div>
+  <div id="vignette"></div>
+  <div id="crosshair"></div>
+
+  <header id="hud">
+    <div class="brand">
+      <span class="level">LEVEL 0</span>
+      <span class="location">THE BACKROOMS</span>
+    </div>
+    <div id="objective">
+      <span class="eyebrow">OBJECTIVE</span>
+      <strong>Find 3 power cells</strong>
+    </div>
+  </header>
+
+  <aside id="status">
+    <div class="meter-row">
+      <span>FLASHLIGHT</span>
+      <div class="meter"><div id="battery"></div></div>
+    </div>
+    <div class="meter-row">
+      <span>STABILITY</span>
+      <div class="meter"><div id="sanity"></div></div>
+    </div>
+  </aside>
+
+  <div id="cellCount"><span id="cells">0</span> / 3 CELLS</div>
+
+  <div id="prompt">WASD / ARROW KEYS TO MOVE<br />MOUSE / ← → TO LOOK</div>
+
+  <section id="menu" class="overlay">
+    <div class="panel">
+      <div class="warning">NO CLIP DETECTED</div>
+      <h1>THE<br /><em>BACKROOMS</em></h1>
+      <p>Find three power cells. Reach the elevator.<br />Do not let the entity reach you.</p>
+      <button id="start">ENTER LEVEL 0</button>
+      <div class="controls">WASD · MOVE &nbsp;&nbsp; ← → · LOOK &nbsp;&nbsp; SHIFT · RUN</div>
+    </div>
+  </section>
+
+  <section id="message" class="overlay hidden">
+    <div class="panel small">
+      <div id="messageCode" class="warning">SIGNAL LOST</div>
+      <h2 id="messageTitle">YOU WERE FOUND</h2>
+      <p id="messageText"></p>
+      <button id="again">TRY AGAIN</button>
+    </div>
+  </section>
+
+  <div id="mobile" aria-label="Touch controls">
+    <div id="movePad">
+      <button data-key="w">▲</button>
+      <button data-key="a">◀</button>
+      <button data-key="s">▼</button>
+      <button data-key="d">▶</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
